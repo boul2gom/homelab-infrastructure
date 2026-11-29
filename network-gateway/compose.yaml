@@ -187,7 +187,8 @@ services:
     environment:
       CLOUDFLARE_API_TOKEN: ${CLOUDFLARE_API_TOKEN}
       DOMAINS: eu-west-3.boul2gom.com
-      PROXIED: "true"
+      IP4_DOMAINS: vpn.boul2gom.com,negotiate.boul2gom.com,relay.boul2gom.com
+      PROXIED: "is(eu-west-3.boul2gom.com)"
       
   blocky:
     <<: *defaults
@@ -380,7 +381,7 @@ services:
     environment:
       NB_LOG_LEVEL: info
       NB_LISTEN_ADDRESS: :33080
-      NB_EXPOSED_ADDRESS: rels://relay.boul2gom.com:443/relay
+      NB_EXPOSED_ADDRESS: rels://relay.boul2gom.com:443
       NB_AUTH_SECRET: ${NETBIRD_AUTH_SECRET}
     labels:
       traefik.enable: "true"
