@@ -187,7 +187,7 @@ services:
     environment:
       CLOUDFLARE_API_TOKEN: ${CLOUDFLARE_API_TOKEN}
       DOMAINS: eu-west-3.boul2gom.com
-      IP4_DOMAINS: vpn.boul2gom.com,negotiate.boul2gom.com,relay.boul2gom.com
+      IP4_DOMAINS: vpn.boul2gom.com,negotiate.boul2gom.com,relay.boul2gom.com,photos.boul2gom.com
       PROXIED: "is(eu-west-3.boul2gom.com)"
       
   blocky:
