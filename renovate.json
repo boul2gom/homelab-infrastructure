@@ -9,6 +9,9 @@
   ],
   "timezone": "Europe/Paris",
   "labels": ["dependencies", "docker"],
+  "platformAutomerge": false,
+  "automergeStrategy": "squash",
+  "ignoreTests": true,
   "dependencyDashboard": {
     "title": "📦 Dashboard - Renovate"
   },
@@ -53,9 +56,9 @@
       ]
     },
     {
-      "description": "Automerge patch updates (x.y.Z) for stable versions >= 1.0.0 after a 24-hour stability period",
+      "description": "Automerge patch and minor updates (x.Y.Z) for stable versions >= 1.0.0 after a 24-hour stability period",
       "matchDatasources": ["docker"],
-      "matchUpdateTypes": ["patch"],
+      "matchUpdateTypes": ["patch", "minor"],
       "minimumReleaseAge": "1 day",
       "automerge": true
     },
@@ -138,6 +141,7 @@
         "netbirdio/netbird"
       ],
       "groupName": "netbird",
+      "automerge": false,
       "commitMessageTopic": "netbird stack",
       "commitMessageExtra": "to {{newVersion}}"
     },
