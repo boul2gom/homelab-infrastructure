@@ -218,7 +218,7 @@ services:
       
   blocky-ui:
     <<: *defaults
-    image: ghcr.io/gabeduartem/blocky-ui:2.2.0
+    image: ghcr.io/gabeduartem/blocky-ui:2.2.1
     container_name: blocky-ui
     depends_on:
       blocky:
