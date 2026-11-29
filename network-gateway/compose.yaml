@@ -130,7 +130,7 @@ services:
       
   homarr:
     <<: *defaults
-    image: ghcr.io/homarr-labs/homarr:v2.14.0
+    image: ghcr.io/homarr-labs/homarr:v2.15.0
     container_name: homarr
     networks:
       - proxy-network
