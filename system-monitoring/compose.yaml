@@ -91,7 +91,7 @@ services:
 
   dozzle:
     <<: *defaults
-    image: amir20/dozzle:v11.6.0-alpine
+    image: amir20/dozzle:v11.6.1-alpine
     container_name: dozzle
     networks:
       - data-network
