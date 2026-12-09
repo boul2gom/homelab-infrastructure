@@ -9,6 +9,8 @@
   ],
   "timezone": "Europe/Paris",
   "labels": ["dependencies", "docker"],
+  "assignees": ["boul2gom"],
+  "reviewers": ["boul2gom"],
   "platformAutomerge": false,
   "automergeStrategy": "squash",
   "ignoreTests": true,
