@@ -140,7 +140,7 @@ services:
     <<: *defaults
     profiles:
       - future
-    image: getmeili/meilisearch:v1.60.0
+    image: getmeili/meilisearch:v1.60.1
     container_name: meilisearch
     networks:
       - data-network
