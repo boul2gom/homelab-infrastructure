@@ -62,12 +62,14 @@
       "matchDatasources": ["docker"],
       "matchUpdateTypes": ["patch", "minor"],
       "minimumReleaseAge": "1 day",
+      "minimumReleaseAgeBehaviour": "timestamp-optional",
       "automerge": true
     },
     {
       "description": "Disable automerge on all 0.x.y versions (e.g. Blocky, Scrutiny, Calibre-Web, NetBird) as patch releases often include new features",
       "matchDatasources": ["docker"],
       "matchCurrentVersion": "/^v?0\\./",
+      "minimumReleaseAge": null,
       "automerge": false
     },
     {
@@ -83,6 +85,7 @@
       "description": "Memos uses CalVer (e.g. 26.11.0): disable automerge so new features in release notes are not missed",
       "matchDatasources": ["docker"],
       "matchPackageNames": ["neosmemo/memos"],
+      "minimumReleaseAge": null,
       "automerge": false
     },
     {
@@ -101,6 +104,7 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["ghcr.io/immich-app/postgres"],
       "versioning": "regex:^(?<major>\\d+)-vectorchord(?<minor>\\d+)\\.(?<patch>\\d+)\\.(?<build>\\d+)(?<compatibility>-.*)?$",
+      "minimumReleaseAge": null,
       "automerge": false
     },
     {
@@ -143,6 +147,7 @@
         "netbirdio/netbird"
       ],
       "groupName": "netbird",
+      "minimumReleaseAge": null,
       "automerge": false,
       "commitMessageTopic": "netbird stack",
       "commitMessageExtra": "to {{newVersion}}"
