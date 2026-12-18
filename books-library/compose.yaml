@@ -50,7 +50,7 @@ services:
 
   calibre-web:
     <<: *defaults
-    image: lscr.io/linuxserver/calibre-web:0.6.27
+    image: lscr.io/linuxserver/calibre-web:0.6.28
     container_name: calibre-web
     security_opt:
       - no-new-privileges:true
