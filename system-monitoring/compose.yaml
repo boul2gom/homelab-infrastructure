@@ -43,7 +43,7 @@ services:
 
   scrutiny-web:
     <<: *defaults
-    image: ghcr.io/analogj/scrutiny:v0.10.0-web
+    image: ghcr.io/analogj/scrutiny:v0.11.0-web
     container_name: scrutiny-web
     networks:
       - data-network
@@ -67,7 +67,7 @@ services:
 
   scrutiny-collector:
     <<: *defaults
-    image: ghcr.io/analogj/scrutiny:v0.10.0-collector
+    image: ghcr.io/analogj/scrutiny:v0.11.0-collector
     container_name: scrutiny-collector
     cap_add:
       - SYS_RAWIO
