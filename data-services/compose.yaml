@@ -83,7 +83,7 @@ services:
     <<: *defaults
     profiles:
       - future
-    image: rabbitmq:4.4.1-alpine
+    image: rabbitmq:4.4.2-alpine
     container_name: rabbitmq
     networks:
       - data-network
