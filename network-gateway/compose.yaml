@@ -254,7 +254,7 @@ services:
       
   netbird-dashboard:
     <<: *defaults
-    image: netbirdio/dashboard:v2.102.1
+    image: netbirdio/dashboard:v2.103.0
     container_name: netbird-dashboard
     networks:
       - gateway-network
