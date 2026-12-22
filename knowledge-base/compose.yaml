@@ -71,7 +71,7 @@ services:
       
   outline:
     <<: *defaults
-    image: outlinewiki/outline:1.13.0
+    image: outlinewiki/outline:1.14.0
     container_name: outline
     networks:
       - data-network
