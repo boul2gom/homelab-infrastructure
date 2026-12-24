@@ -103,7 +103,7 @@ services:
       
   sablier:
     <<: *defaults
-    image: ghcr.io/sablierapp/sablier:1.22.1
+    image: ghcr.io/sablierapp/sablier:1.22.2
     container_name: sablier
     user: 1000:1000
     group_add:
