@@ -48,7 +48,7 @@ services:
       
   iframely:
     <<: *defaults
-    image: makeplane/iframely:v2.5.9
+    image: makeplane/iframely:v2.5.10
     entrypoint: ["node", "server.js"]
     container_name: iframely
     networks:
